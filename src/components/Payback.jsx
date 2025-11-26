@@ -38,10 +38,10 @@ export default function Payback() {
           </h2>
 
           <p className="text-base sm:text-lg opacity-90 leading-relaxed mb-8 text-center md:text-left">
-            Payback Rewards offers a private capital reward structure where clients earn 
+            Payback offers a private capital reward structure (invite-only) where clients earn 
             rewards generated from professional forex and crypto trading — without being 
             exposed to trading risk. Operating under SEBI-compliant frameworks and AP 
-            licenses, Payback Rewards focuses on safe, automated, and long-term financial growth.
+            licenses, Payback focuses on safe, automated, and long-term financial growth.
           </p>
 
           <h3 className="text-xl font-bold mb-4">What We Offer</h3>

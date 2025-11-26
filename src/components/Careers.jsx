@@ -2,7 +2,7 @@ export default function Careers() {
   return (
     <section className="relative py-20 px-6 w-full overflow-hidden">
 
-      <div className="absolute inset-0 bg-gradient-to-br from-black/50 via-indigo-950 to-black"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-stone-950 to-black"></div>
 
       {/* Content Wrapper */}
       <div className="relative z-10 max-w-7xl mx-auto text-center text-white">

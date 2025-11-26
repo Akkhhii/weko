@@ -10,17 +10,6 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen w-full overflow-hidden">
 
-      {/* <video
-        src="/weko.mp4"
-        className="absolute top-0 left-0 w-full h-full object-cover"
-        autoPlay
-        loop
-        muted
-        playsInline
-        preload="auto"
-      >
-        <source src="/weko.mp4" type="video/mp4" />
-      </video> */}
       <div
         className="absolute inset-0 bg-cover bg-center brightness-30"
         style={{
@@ -30,7 +19,7 @@ export default function Hero() {
 
       <div className="absolute inset-0 bg-black/5"></div>
 
-      <div className="relative z-10 flex flex-col items-center justify-center text-center min-h-screen px-4 text-white">
+      <div className="relative z-10 flex flex-col items-center justify-center text-center min-h-screen px-4 text-white mt-20">
 
         {/* Heading */}
         <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold tracking-wide md:tracking-[0.3em] mb-4">
@@ -59,12 +48,7 @@ export default function Hero() {
           </button>
 
         </div>
-
-        {/* CTA Button */}
-        {/* <button className="mt-8 sm:mt-10 bg-white text-black font-semibold px-6 py-2 rounded-md tracking-widest cursor-pointer transition-all duration-300 hover:scale-110 hover:shadow-xl hover:shadow-black/20">
-          CTA BUTTON
-        </button> */}
-
+        
       </div>
     </section>
   );

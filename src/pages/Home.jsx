@@ -9,13 +9,20 @@ import Payback from "../components/Payback"
 import Careers from "../components/Careers"
 import Contact from "../components/Contact"
 import Footer from "../components/Footer"
+import Navbar from "../components/Navbar"
+import Sidebar from "../components/Sidebar"
+import ISOSection from "../components/ISOSection"
 
 const Home = () => {
     return (
         <>
+        
+            <Navbar/>
+            <Sidebar/>
             <Hero />
             <About />
             <Companies />
+            <ISOSection/>
             <Founder />
             <CreativeFields/>
             <WekoPlatform />
